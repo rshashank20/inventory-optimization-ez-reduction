@@ -61,7 +61,7 @@ consumption history, snapshot 14 Dec 2026.
 | Interactive | `pip install -r requirements.txt && streamlit run app.py` (buyer workspace: Today, Supplier commitments, Inventory actions, Policy & risk) |
 | Rebuild everything | `pip install -r requirements-dev.txt && python src/build_outputs.py && pytest -q` |
 
-## Why this maps to the Buyer I role
+## What a buyer does with it
 
 | Buyer I responsibility | Where it is proven here |
 |---|---|
