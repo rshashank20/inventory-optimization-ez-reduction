@@ -1,0 +1,76 @@
+part_id,part_name,category,unit_cost_inr,lead_time_days,moq,lot_multiple,primary_supplier_id,alternate_supplier_id,criticality,avg_weekly_demand,safety_stock,planning_type,lifecycle
+P001,Vacuum Flange,Machined Parts,13464.79,35,5,5,SUP10,SUP02,Major,17.77,20,MRP,obsolete
+P002,Chamber Bracket,Machined Parts,8694.63,46,10,5,SUP02,SUP01,Major,3.29,4,MRP,declining
+P003,Precision Shaft,Machined Parts,6606.8,45,5,5,SUP02,SUP01,Major,12.53,15,MRP,stable
+P004,Mounting Plate,Machined Parts,3570.71,42,20,25,SUP10,SUP01,Minor,20.38,25,MRP,stable
+P005,Valve Body,Machined Parts,2183.63,31,50,10,SUP10,SUP02,Critical,39.91,42,MRP,stable
+P006,Heat Sink Block,Machined Parts,11858.47,40,10,5,SUP01,SUP10,Major,5.96,4,MRP,declining
+P007,Guide Rail Block,Machined Parts,5086.4,43,5,1,SUP10,SUP01,Major,10.65,14,MRP,stable
+P008,Seal Housing,Machined Parts,9417.02,27,20,1,SUP01,SUP02,Minor,60.11,30,MRP,stable
+P009,Motor Adapter,Machined Parts,3136.45,42,100,10,SUP02,SUP10,Major,5.34,7,MRP,declining
+P010,Alignment Fixture,Machined Parts,9791.59,29,10,1,SUP10,SUP02,Critical,31.41,32,MRP,stable
+P011,Gas Manifold Block,Machined Parts,13500.46,42,10,1,SUP10,SUP01,Minor,5.3,7,MRP,stable
+P012,Bearing Housing,Machined Parts,6900.83,33,5,1,SUP10,SUP02,Critical,5.29,6,MRP,declining
+P013,Controller PCB,Electronics,9009.53,57,10,1,SUP04,SUP12,Major,21.4,36,MRP,stable
+P014,Power Supply Module,Electronics,11450.79,47,20,1,SUP12,SUP04,Critical,33.98,70,MRP,obsolete
+P015,Stepper Driver,Electronics,4482.76,37,50,25,SUP04,SUP11,Critical,10.63,15,MRP,stable
+P016,I/O Expansion Board,Electronics,5376.4,30,20,1,SUP12,SUP11,Major,5.86,10,MRP,obsolete
+P017,Signal Amplifier,Electronics,21104.99,62,2,1,SUP03,SUP11,Major,24.35,22,MRP,stable
+P018,Relay Module,Electronics,3938.0,39,20,5,SUP04,SUP12,Major,10.64,15,MRP,non_moving
+P019,Encoder Interface,Electronics,3877.38,44,100,10,SUP03,SUP12,Critical,37.36,28,MRP,non_moving
+P020,Heater Controller,Electronics,8418.35,33,10,1,SUP04,SUP12,Major,37.56,48,MRP,stable
+P021,Safety Interlock Board,Electronics,3173.43,40,50,5,SUP04,SUP11,Minor,3.29,5,MRP,stable
+P022,Communication Gateway,Electronics,16783.57,44,5,5,SUP04,SUP12,Minor,5.99,9,MRP,stable
+P023,Pressure Transducer,Sensors,5214.06,41,20,1,SUP11,SUP05,Critical,6.39,7,MRP,declining
+P024,Temperature Sensor RTD,Sensors,5307.63,40,5,5,SUP07,SUP11,Major,5.98,10,MRP,non_moving
+P025,Flow Sensor,Sensors,16127.15,25,5,5,SUP05,SUP11,Major,29.9,12,MRP,obsolete
+P026,Proximity Sensor,Sensors,8539.77,24,10,1,SUP07,SUP05,Critical,49.35,64,MRP,stable
+P027,Vacuum Gauge Sensor,Sensors,1683.45,32,20,10,SUP07,SUP11,Major,14.69,22,MRP,stable
+P028,Position Encoder,Sensors,1998.02,25,50,25,SUP07,SUP05,Minor,29.07,39,MRP,stable
+P029,Humidity Sensor,Sensors,3924.32,37,50,10,SUP05,SUP11,Critical,30.06,14,MRP,declining
+P030,Current Sensor,Sensors,5712.71,34,20,1,SUP05,SUP11,Major,23.4,11,MRP,stable
+P031,Optical Limit Sensor,Sensors,20199.79,34,1,1,SUP05,SUP11,Major,25.06,11,MRP,stable
+P032,Level Sensor,Sensors,3761.32,28,50,10,SUP07,SUP11,Major,4.24,6,MRP,stable
+P033,Solenoid Valve,Pneumatics,8808.2,14,20,5,SUP06,SUP07,Major,5.97,4,MRP,stable
+P034,Pneumatic Cylinder,Pneumatics,5493.45,17,5,1,SUP06,SUP07,Major,22.33,13,MRP,obsolete
+P035,Pressure Regulator,Pneumatics,7381.81,22,5,5,SUP10,SUP07,Critical,10.3,10,MRP,stable
+P036,Flow Control Valve,Pneumatics,3833.57,15,50,10,SUP10,SUP06,Minor,5.32,4,MRP,stable
+P037,Air Filter Regulator,Pneumatics,1850.15,19,100,10,SUP07,SUP10,Major,5.96,7,MRP,stable
+P038,Vacuum Ejector,Pneumatics,12330.07,21,5,1,SUP06,SUP10,Critical,17.56,12,MRP,declining
+P039,Check Valve,Pneumatics,14653.56,18,20,1,SUP06,SUP07,Minor,7.44,5,MRP,stable
+P040,Fitting Manifold,Pneumatics,3433.17,39,50,5,SUP10,SUP06,Minor,39.97,47,MRP,stable
+P041,Proportional Valve,Pneumatics,2200.06,38,20,25,SUP07,SUP10,Critical,41.61,68,MRP,stable
+P042,Quick Exhaust Valve,Pneumatics,1464.97,40,20,5,SUP10,SUP06,Minor,50.32,60,MRP,stable
+P043,Motor Power Cable,Cables & Harness,590.92,21,50,25,SUP12,SUP04,Critical,24.99,35,MRP,non_moving
+P044,Sensor Harness,Cables & Harness,3392.15,20,20,25,SUP12,SUP04,Major,13.39,18,MRP,stable
+P045,Control Panel Harness,Cables & Harness,364.54,17,20,5,SUP08,SUP04,Major,30.48,16,MRP,declining
+P046,Ethernet Cable Assembly,Cables & Harness,1536.46,16,100,25,SUP04,SUP12,Major,24.57,22,MRP,stable
+P047,Heater Cable,Cables & Harness,3667.56,14,100,5,SUP08,SUP04,Critical,5.36,3,MRP,stable
+P048,Encoder Cable,Cables & Harness,5260.19,16,5,1,SUP12,SUP04,Major,18.09,22,MRP,non_moving
+P049,Grounding Strap,Cables & Harness,2427.39,20,100,10,SUP04,SUP08,Minor,23.49,23,MRP,stable
+P050,Interconnect Harness,Cables & Harness,1772.26,14,20,10,SUP04,SUP08,Critical,5.94,5,MRP,stable
+P051,Power Distribution Cable,Cables & Harness,1190.86,14,100,5,SUP12,SUP04,Minor,22.57,26,MRP,stable
+P052,Signal Cable Assembly,Cables & Harness,1371.21,30,50,25,SUP08,SUP12,Critical,5.95,5,MRP,stable
+P053,SHCS Bolt M6 SS,Fasteners,179.97,10,1000,100,SUP09,SUP02,Major,158.45,32,Reorder point,stable
+P054,Hex Nut M8 SS,Fasteners,201.86,15,1000,250,SUP02,SUP12,Major,210.5,143,Reorder point,non_moving
+P055,Flat Washer M6,Fasteners,53.73,8,500,250,SUP02,SUP09,Major,172.68,86,Reorder point,stable
+P056,Threaded Insert M5,Fasteners,30.48,10,1000,250,SUP12,SUP09,Minor,429.11,407,Reorder point,obsolete
+P057,Dowel Pin 6mm,Fasteners,18.31,13,500,100,SUP12,SUP02,Minor,47.93,52,Reorder point,stable
+P058,Spring Washer M8,Fasteners,23.08,11,1000,250,SUP02,SUP09,Critical,60.53,36,Reorder point,stable
+P059,Cable Tie Pack,Fasteners,23.77,13,200,250,SUP02,SUP09,Critical,259.12,164,Reorder point,stable
+P060,Panel Screw M4,Fasteners,17.6,9,500,250,SUP02,SUP09,Major,66.77,35,Reorder point,stable
+P061,Vacuum Pump Oil 1L,Consumables,1450.0,14,24,12,SUP05,,Major,18.0,6,Reorder point,stable
+P062,HEPA Filter Cartridge,Consumables,3200.0,28,10,5,SUP05,,Critical,6.0,3,Reorder point,non_moving
+P063,Nitrile Gloves (Box),Consumables,420.0,7,100,50,SUP12,,Minor,140.0,111,Reorder point,stable
+P064,Cleanroom Wipes (Pack),Consumables,680.0,10,50,25,SUP12,,Minor,85.0,81,Reorder point,stable
+P065,O-Ring Kit FKM,Spares,890.0,21,20,10,SUP05,,Major,12.0,5,Reorder point,non_moving
+P066,Stepper Motor Spare,Spares,18400.0,45,2,1,SUP03,,Critical,0.7,1,Reorder point,stable
+P067,Servo Drive Spare,Spares,26500.0,56,1,1,SUP03,,Critical,0.4,1,Reorder point,stable
+P068,Pressure Gauge Spare,Spares,4100.0,30,5,5,SUP07,,Major,1.6,3,Reorder point,declining
+P069,Solenoid Coil Spare,Spares,2350.0,24,10,5,SUP06,,Major,3.2,3,Reorder point,stable
+P070,Ball Bearing 6204,Spares,760.0,18,20,10,SUP02,,Major,9.0,7,Reorder point,stable
+P071,Timing Belt GT2,Spares,540.0,16,20,10,SUP06,,Minor,7.0,4,Reorder point,obsolete
+P072,Thermal Paste Syringe,Consumables,310.0,12,50,25,SUP12,,Minor,44.0,46,Reorder point,stable
+P073,IPA Solvent 5L,Consumables,980.0,9,20,10,SUP12,,Minor,26.0,24,Reorder point,declining
+P074,Legacy Controller Board,Spares,14200.0,60,1,1,SUP03,,Major,0.5,1,Reorder point,obsolete
+P075,Calibration Gas Cylinder,Consumables,5600.0,35,4,2,SUP07,,Critical,1.1,2,Reorder point,stable

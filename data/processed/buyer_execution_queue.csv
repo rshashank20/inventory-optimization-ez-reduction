@@ -1,0 +1,76 @@
+priority,po_id,part_id,part_name,supplier_id,buyer,revised_eta,days_to_eta,open_qty,open_value_inr,criticality,health_class,attention_reason,recommended_action
+P1,PO26155,P041,Proportional Valve,SUP07,Buyer-3,2026-11-24,-20,77,174935.53,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26105,P005,Valve Body,SUP02,Buyer-1,2026-11-24,-20,63,139403.25,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26086,P060,Panel Screw M4,SUP02,Buyer-3,2026-11-24,-20,500,8400.0,Major,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26179,P051,Power Distribution Cable,SUP04,Buyer-1,2026-11-25,-19,100,112956.0,Minor,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26112,P015,Stepper Driver,SUP04,Buyer-3,2026-11-26,-18,50,234841.0,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26139,P047,Heater Cable,SUP04,Buyer-1,2026-11-26,-18,11,41290.15,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26083,P045,Control Panel Harness,SUP08,Buyer-3,2026-11-26,-18,82,28964.04,Major,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26001,P045,Control Panel Harness,SUP08,Buyer-3,2026-11-28,-16,115,44767.2,Major,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26140,P030,Current Sensor,SUP05,Buyer-3,2026-11-30,-14,40,226249.2,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26127,P058,Spring Washer M8,SUP02,Buyer-1,2026-11-30,-14,430,10470.5,Critical,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26153,P040,Fitting Manifold,SUP10,Buyer-3,2026-12-01,-13,55,195097.1,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26031,P045,Control Panel Harness,SUP04,Buyer-2,2026-12-03,-11,53,19761.58,Major,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26169,P020,Heater Controller,SUP12,Buyer-3,2026-12-06,-8,106,921496.16,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26067,P053,SHCS Bolt M6 SS,SUP09,Buyer-1,2026-12-06,-8,594,115331.04,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26145,P039,Check Valve,SUP06,Buyer-2,2026-12-06,-8,6,89756.76,Minor,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26048,P017,Signal Amplifier,SUP03,Buyer-1,2026-12-09,-5,82,1764774.48,Major,Excess,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26180,P028,Position Encoder,SUP07,Buyer-1,2026-12-09,-5,50,106770.5,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26047,P026,Proximity Sensor,SUP05,Buyer-3,2026-12-10,-4,54,494744.76,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26050,P057,Dowel Pin 6mm,SUP02,Buyer-1,2026-12-10,-4,500,8790.0,Minor,Healthy,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26028,P024,Temperature Sensor RTD,SUP07,Buyer-3,2026-12-13,-1,20,112849.0,Major,Non-moving,Past due delivery,Expedite shipment and escalate supplier
+P1,PO26096,P026,Proximity Sensor,SUP07,Buyer-3,2026-12-14,0,164,1328826.4,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26063,P018,Relay Module,SUP04,Buyer-1,2026-12-14,0,21,78005.55,Major,Non-moving,Billing exception,Resolve invoice / payment exception
+P1,PO26123,P043,Motor Power Cable,SUP12,Buyer-2,2026-12-14,0,29,18601.76,Critical,Non-moving,Receiving exception,Resolve receipt and quality disposition
+P1,PO26114,P041,Proportional Valve,SUP07,Buyer-1,2026-12-15,1,125,284971.25,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26081,P035,Pressure Regulator,SUP10,Buyer-1,2026-12-15,1,17,122450.15,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26007,P005,Valve Body,SUP02,Buyer-2,2026-12-17,3,90,185517.0,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26072,P006,Heat Sink Block,SUP01,Buyer-1,2026-12-18,4,20,256841.8,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26058,P053,SHCS Bolt M6 SS,SUP09,Buyer-3,2026-12-18,4,1000,189680.0,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26103,P020,Heater Controller,SUP12,Buyer-2,2026-12-19,5,62,524160.4,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26132,P040,Fitting Manifold,SUP10,Buyer-3,2026-12-20,6,19,69942.61,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26136,P026,Proximity Sensor,SUP07,Buyer-1,2026-12-21,7,176,1564187.68,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26052,P035,Pressure Regulator,SUP10,Buyer-1,2026-12-21,7,35,276051.3,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26045,P008,Seal Housing,SUP01,Buyer-3,2026-12-22,8,219,2176846.86,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26073,P009,Motor Adapter,SUP10,Buyer-1,2026-12-22,8,100,301403.0,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26135,P035,Pressure Regulator,SUP10,Buyer-3,2026-12-22,8,25,196111.75,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26021,P026,Proximity Sensor,SUP07,Buyer-3,2026-12-26,12,83,700373.09,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26087,P031,Optical Limit Sensor,SUP05,Buyer-3,2026-12-27,13,59,1280053.38,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26095,P041,Proportional Valve,SUP07,Buyer-1,2026-12-27,13,50,113748.0,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26120,P005,Valve Body,SUP02,Buyer-2,2026-12-29,15,160,340614.4,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26020,P015,Stepper Driver,SUP04,Buyer-2,2026-12-29,15,50,242590.5,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26107,P040,Fitting Manifold,SUP10,Buyer-2,2026-12-30,16,80,263686.4,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26037,P028,Position Encoder,SUP07,Buyer-1,2026-12-30,16,50,108637.0,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26012,P013,Controller PCB,SUP04,Buyer-1,2026-12-31,17,46,401288.82,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26004,P008,Seal Housing,SUP02,Buyer-3,2027-01-03,20,167,1570635.0,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26080,P003,Precision Shaft,SUP02,Buyer-1,2027-01-03,20,25,163903.0,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26146,P006,Heat Sink Block,SUP01,Buyer-2,2027-01-06,23,25,312933.0,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26046,P026,Proximity Sensor,SUP07,Buyer-1,2027-01-07,24,147,1190422.17,Critical,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26154,P002,Chamber Bracket,SUP02,Buyer-1,2027-01-08,25,10,83840.6,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26178,P020,Heater Controller,SUP04,Buyer-1,2027-01-09,26,56,481450.48,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26074,P031,Optical Limit Sensor,SUP05,Buyer-2,2027-01-13,30,47,894388.85,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26077,P011,Gas Manifold Block,SUP10,Buyer-2,2027-01-15,32,21,286693.89,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26141,P040,Fitting Manifold,SUP10,Buyer-1,2027-01-16,33,110,399330.8,Minor,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26009,P013,Controller PCB,SUP04,Buyer-3,2027-01-23,40,54,521408.34,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P1,PO26125,P003,Precision Shaft,SUP02,Buyer-2,2027-01-24,41,40,274380.4,Major,Shortage risk,Shortage risk — pull in / expedite,Request pull-in; align planning and manufacturing
+P2,PO26017,P056,Threaded Insert M5,SUP09,Buyer-3,2026-12-07,-7,282,8987.34,Minor,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26131,P042,Quick Exhaust Valve,SUP10,Buyer-1,2026-12-23,9,135,204597.9,Minor,Excess,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26159,P050,Interconnect Harness,SUP04,Buyer-3,2026-12-23,9,20,36863.8,Critical,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26111,P059,Cable Tie Pack,SUP02,Buyer-1,2026-12-28,14,750,17092.5,Critical,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26002,P055,Flat Washer M6,SUP02,Buyer-2,2026-12-30,16,750,38910.0,Major,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26156,P059,Cable Tie Pack,SUP02,Buyer-3,2026-12-30,16,750,17775.0,Critical,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26161,P025,Flow Sensor,SUP05,Buyer-1,2027-01-01,18,120,1969477.2,Major,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26110,P055,Flat Washer M6,SUP02,Buyer-1,2027-01-06,23,750,42000.0,Major,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26134,P017,Signal Amplifier,SUP11,Buyer-3,2027-01-09,26,54,1083275.64,Major,Excess,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26163,P025,Flow Sensor,SUP05,Buyer-2,2027-01-11,28,85,1392547.35,Major,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26170,P001,Vacuum Flange,SUP10,Buyer-3,2027-01-23,40,55,747337.25,Major,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26142,P014,Power Supply Module,SUP12,Buyer-3,2027-01-23,40,38,461075.66,Critical,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26079,P038,Vacuum Ejector,SUP10,Buyer-3,2027-01-25,42,42,501277.14,Critical,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26015,P004,Mounting Plate,SUP01,Buyer-1,2027-01-25,42,75,274530.0,Minor,Excess,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26113,P043,Motor Power Cable,SUP12,Buyer-1,2027-01-30,47,100,56968.0,Critical,Non-moving,Supplier proposed revised date,Follow up and confirm revised ETA
+P2,PO26138,P056,Threaded Insert M5,SUP12,Buyer-2,2027-01-31,48,1250,37125.0,Minor,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26064,P045,Control Panel Harness,SUP08,Buyer-3,2027-02-03,51,75,27953.25,Major,Healthy,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26006,P053,SHCS Bolt M6 SS,SUP09,Buyer-1,2027-02-08,56,1000,185300.0,Major,Shortage risk,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26026,P010,Alignment Fixture,SUP10,Buyer-1,2027-02-17,65,91,858211.9,Critical,Excess,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26129,P054,Hex Nut M8 SS,SUP02,Buyer-1,2027-02-27,75,1000,204670.0,Major,Non-moving,Supplier acknowledgement pending,Follow up and confirm revised ETA
+P2,PO26173,P014,Power Supply Module,SUP12,Buyer-1,2027-03-03,79,80,907473.6,Critical,Obsolete,Supplier acknowledgement pending,Follow up and confirm revised ETA

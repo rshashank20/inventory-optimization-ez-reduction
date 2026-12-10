@@ -1,0 +1,23 @@
+part_id,part_name,category,abc_class,xyz_class,health_class,excess_qty,excess_value_inr,provision_inr,disposition,recovery_pct,recovery_value_inr,owner,priority
+P001,Vacuum Flange,Machined Parts,B,Z,Obsolete,60.0,807887.4,727098.66,Scrap / write-off,0.05,40394.37,Finance,P1
+P014,Power Supply Module,Electronics,A,Z,Obsolete,56.0,641244.24,577119.816,Scrap / write-off,0.05,32062.212,Finance,P1
+P034,Pneumatic Cylinder,Pneumatics,B,Z,Obsolete,90.0,494410.5,444969.45,Scrap / write-off,0.05,24720.525,Finance,P1
+P025,Flow Sensor,Sensors,A,Z,Obsolete,30.0,483814.5,435433.05,Scrap / write-off,0.05,24190.725000000002,Finance,P1
+P054,Hex Nut M8 SS,Fasteners,C,Z,Non-moving,2355.0,475380.30000000005,237690.15000000002,Scrap / write-off,0.05,23769.015000000003,Finance,P2
+P048,Encoder Cable,Cables & Harness,B,Y,Non-moving,80.0,420815.19999999995,210407.59999999998,Transfer / reuse,0.6,252489.11999999997,Planning,P2
+P064,Cleanroom Wipes (Pack),Consumables,B,X,Excess,497.0,337960.0,33796.0,Consume first,1.0,337960.0,Planning,P2
+P019,Encoder Interface,Electronics,A,Z,Non-moving,68.0,263661.84,131830.92,Transfer / reuse,0.6,158197.10400000002,Planning,P2
+P062,HEPA Filter Cartridge,Consumables,C,Z,Non-moving,80.0,256000.0,128000.0,Scrap / write-off,0.05,12800.0,Finance,P2
+P074,Legacy Controller Board,Spares,C,Z,Obsolete,17.0,241400.0,217260.0,Scrap / write-off,0.05,12070.0,Finance,P1
+P065,O-Ring Kit FKM,Spares,C,Z,Non-moving,251.0,223390.0,111695.0,Scrap / write-off,0.05,11169.5,Finance,P2
+P073,IPA Solvent 5L,Consumables,B,Y,Excess,194.0,190120.0,19012.0,Consume first,1.0,190120.0,Planning,P2
+P018,Relay Module,Electronics,B,Y,Non-moving,34.0,133892.0,66946.0,Transfer / reuse,0.6,80335.2,Planning,P2
+P016,I/O Expansion Board,Electronics,C,Z,Obsolete,20.0,107528.0,96775.2,Scrap / write-off,0.05,5376.400000000001,Finance,P1
+P071,Timing Belt GT2,Spares,C,Z,Obsolete,173.0,93420.0,84078.0,Scrap / write-off,0.05,4671.0,Finance,P1
+P066,Stepper Motor Spare,Spares,C,Z,Excess,5.0,92000.0,9200.0,Consume first,1.0,92000.0,Planning,P3
+P024,Temperature Sensor RTD,Sensors,C,Z,Non-moving,12.0,63691.56,31845.78,Scrap / write-off,0.05,3184.578,Finance,P3
+P056,Threaded Insert M5,Fasteners,C,Z,Obsolete,1468.0,44744.64,40270.176,Scrap / write-off,0.05,2237.232,Finance,P1
+P068,Pressure Gauge Spare,Spares,C,Z,Excess,7.0,28700.0,2870.0,Consume first,1.0,28700.0,Planning,P3
+P067,Servo Drive Spare,Spares,C,Z,Excess,1.0,26500.0,2650.0,Consume first,1.0,26500.0,Planning,P3
+P043,Motor Power Cable,Cables & Harness,C,Y,Non-moving,36.0,21273.12,10636.56,Scrap / write-off,0.05,1063.656,Finance,P3
+P023,Pressure Transducer,Sensors,B,Y,Excess,1.0,5214.06,521.4060000000001,Consume first,1.0,5214.06,Planning,P3

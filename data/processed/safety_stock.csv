@@ -1,0 +1,76 @@
+part_id,part_name,planning_type,abc_class,service_level,safety_stock,safety_stock_recommended,safety_stock_value_delta_inr,reorder_point
+P017,Signal Amplifier,MRP,A,0.98,22,91,-1456244.31,
+P031,Optical Limit Sensor,MRP,A,0.98,11,80,-1393785.51,
+P026,Proximity Sensor,MRP,A,0.98,64,214,-1280965.5,
+P008,Seal Housing,MRP,A,0.98,30,131,-951119.02,
+P020,Heater Controller,MRP,A,0.98,48,139,-766069.85,
+P010,Alignment Fixture,MRP,A,0.98,32,103,-695202.89,
+P013,Controller PCB,MRP,A,0.98,36,126,-810857.7000000001,
+P038,Vacuum Ejector,MRP,A,0.98,12,22,-123300.7,
+P030,Current Sensor,MRP,A,0.98,11,73,-354188.02,
+P025,Flow Sensor,MRP,A,0.98,12,0,193525.8,
+P040,Fitting Manifold,MRP,A,0.98,47,166,-408547.23,
+P014,Power Supply Module,MRP,A,0.98,70,0,801555.3,
+P022,Communication Gateway,MRP,A,0.98,9,37,-469939.95999999996,
+P039,Check Valve,MRP,A,0.98,5,19,-205149.84,
+P041,Proportional Valve,MRP,A,0.98,68,241,-380610.38,
+P029,Humidity Sensor,MRP,A,0.98,14,37,-90259.36,
+P005,Valve Body,MRP,A,0.98,42,147,-229281.15000000002,
+P003,Precision Shaft,MRP,A,0.98,15,47,-211417.6,
+P042,Quick Exhaust Valve,MRP,A,0.98,60,281,-323758.37,
+P011,Gas Manifold Block,MRP,A,0.98,7,25,-243008.27999999997,
+P035,Pressure Regulator,MRP,A,0.98,10,30,-147636.2,
+P004,Mounting Plate,MRP,A,0.98,25,95,-249949.7,
+P019,Encoder Interface,MRP,A,0.98,28,0,108566.64,
+P006,Heat Sink Block,MRP,A,0.98,4,10,-71150.81999999999,
+P064,Cleanroom Wipes (Pack),Reorder point,B,0.95,81,122,-27880.0,243.0
+P063,Nitrile Gloves (Box),Reorder point,B,0.95,111,158,-19740.0,319.0
+P033,Solenoid Valve,MRP,B,0.95,4,8,-35232.8,
+P028,Position Encoder,MRP,B,0.95,39,83,-87912.88,
+P007,Guide Rail Block,MRP,B,0.95,14,39,-127159.99999999999,
+P015,Stepper Driver,MRP,B,0.95,15,40,-112069.0,
+P001,Vacuum Flange,MRP,B,0.95,20,0,269295.80000000005,
+P049,Grounding Strap,MRP,B,0.95,23,56,-80103.87,
+P044,Sensor Harness,MRP,B,0.95,18,37,-64450.85,
+P046,Ethernet Cable Assembly,MRP,B,0.95,22,41,-29192.74,
+P048,Encoder Cable,MRP,B,0.95,22,0,115724.18,
+P012,Bearing Housing,MRP,B,0.95,6,9,-20702.489999999998,
+P053,SHCS Bolt M6 SS,Reorder point,B,0.95,32,204,-30954.84,534.0
+P023,Pressure Transducer,MRP,B,0.95,7,12,-26070.300000000003,
+P073,IPA Solvent 5L,Reorder point,B,0.95,24,23,980.0,40.0
+P027,Vacuum Gauge Sensor,MRP,B,0.95,22,64,-70704.90000000001,
+P051,Power Distribution Cable,MRP,B,0.95,26,40,-16672.039999999997,
+P061,Vacuum Pump Oil 1L,Reorder point,B,0.95,6,25,-27550.0,62.0
+P002,Chamber Bracket,MRP,B,0.95,4,7,-26083.89,
+P018,Relay Module,MRP,B,0.95,15,0,59070.0,
+P036,Flow Control Valve,MRP,B,0.95,4,10,-23001.420000000002,
+P034,Pneumatic Cylinder,MRP,B,0.95,13,0,71414.84999999999,
+P054,Hex Nut M8 SS,Reorder point,C,0.9,143,0,28865.980000000003,0.0
+P047,Heater Cable,MRP,C,0.9,3,6,-11002.68,
+P032,Level Sensor,MRP,C,0.9,6,13,-26329.24,
+P024,Temperature Sensor RTD,MRP,C,0.9,10,0,53076.3,
+P072,Thermal Paste Syringe,Reorder point,C,0.9,46,71,-7750.0,166.0
+P066,Stepper Motor Spare,Reorder point,C,0.9,1,5,-73600.0,11.0
+P009,Motor Adapter,MRP,C,0.9,7,7,0.0,
+P067,Servo Drive Spare,Reorder point,C,0.9,1,4,-79500.0,12.0
+P037,Air Filter Regulator,MRP,C,0.9,7,14,-12951.050000000001,
+P069,Solenoid Coil Spare,Reorder point,C,0.9,3,19,-37600.0,32.0
+P045,Control Panel Harness,MRP,C,0.9,16,18,-729.08,
+P021,Safety Interlock Board,MRP,C,0.9,5,10,-15867.15,
+P050,Interconnect Harness,MRP,C,0.9,5,8,-5316.78,
+P055,Flat Washer M6,Reorder point,C,0.9,86,157,-3814.83,409.0
+P062,HEPA Filter Cartridge,Reorder point,C,0.9,3,0,9600.0,0.0
+P070,Ball Bearing 6204,Reorder point,C,0.9,7,45,-28880.0,110.0
+P016,I/O Expansion Board,MRP,C,0.9,10,0,53764.0,
+P052,Signal Cable Assembly,MRP,C,0.9,5,10,-6856.05,
+P043,Motor Power Cable,MRP,C,0.9,35,0,20682.199999999997,
+P065,O-Ring Kit FKM,Reorder point,C,0.9,5,0,4450.0,0.0
+P059,Cable Tie Pack,Reorder point,C,0.9,164,308,-3422.88,802.0
+P056,Threaded Insert M5,Reorder point,C,0.9,407,0,12405.36,0.0
+P075,Calibration Gas Cylinder,Reorder point,C,0.9,2,5,-16800.0,11.0
+P068,Pressure Gauge Spare,Reorder point,C,0.9,3,6,-12300.0,12.0
+P058,Spring Washer M8,Reorder point,C,0.9,36,73,-853.9599999999999,183.0
+P060,Panel Screw M4,Reorder point,C,0.9,35,74,-686.4000000000001,195.0
+P057,Dowel Pin 6mm,Reorder point,C,0.9,52,67,-274.65,157.0
+P074,Legacy Controller Board,Reorder point,C,0.9,1,0,14200.0,0.0
+P071,Timing Belt GT2,Reorder point,C,0.9,4,0,2160.0,0.0

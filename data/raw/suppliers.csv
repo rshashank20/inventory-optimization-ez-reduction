@@ -1,0 +1,13 @@
+supplier_id,supplier_name,categories,base_otif,base_defect_rate_pct,lead_time_cv,payment_terms_days
+SUP01,PrecisionWorks Components,Machined Parts,0.93,0.8,0.15,30
+SUP02,Apex CNC Systems,Machined Parts; Fasteners,0.86,1.6,0.28,60
+SUP03,VoltEdge Electronics,Electronics,0.91,0.5,0.18,45
+SUP04,CircuitNest India,Electronics; Cables & Harness,0.82,1.9,0.35,45
+SUP05,SenseCore Instruments,Sensors,0.95,0.4,0.12,45
+SUP06,PneumaFlow Controls,Pneumatics,0.89,1.1,0.22,60
+SUP07,AirLogic Valves,Pneumatics; Sensors,0.78,2.6,0.42,30
+SUP08,HarnessPro Cables,Cables & Harness,0.9,0.9,0.2,60
+SUP09,TorqueFast Hardware,Fasteners,0.96,0.6,0.1,30
+SUP10,MechaSeal Industries,Machined Parts; Pneumatics,0.84,1.4,0.3,30
+SUP11,OptiSignal Devices,Sensors; Electronics,0.88,1.2,0.25,45
+SUP12,GlobalParts Sourcing,Fasteners; Cables & Harness; Electronics,0.75,3.1,0.48,60

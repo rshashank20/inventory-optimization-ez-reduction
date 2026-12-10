@@ -1,0 +1,19 @@
+part_id,part_name,abc_class,health_class,free_qty,open_po_qty,position_horizon_qty,cancel_candidate_qty,cancel_candidate_value_inr
+P025,Flow Sensor,A,Obsolete,30,365.0,0.0,365.0,5886409.75
+P014,Power Supply Module,A,Obsolete,56,315.0,0.0,315.0,3606998.85
+P001,Vacuum Flange,B,Obsolete,60,130.0,0.0,130.0,1750422.7000000002
+P019,Encoder Interface,A,Non-moving,68,350.0,0.0,350.0,1357083.0
+P034,Pneumatic Cylinder,B,Obsolete,90,170.0,0.0,170.0,933886.5
+P048,Encoder Cable,B,Non-moving,80,146.0,0.0,146.0,767987.74
+P054,Hex Nut M8 SS,C,Non-moving,2355,3000.0,0.0,3000.0,605580.0
+P009,Motor Adapter,C,Shortage risk,7,200.0,75.0,132.0,414011.39999999997
+P056,Threaded Insert M5,C,Obsolete,1468,10782.0,0.0,10782.0,328635.36
+P024,Temperature Sensor RTD,C,Non-moving,12,45.0,0.0,45.0,238843.35
+P016,I/O Expansion Board,C,Obsolete,20,42.0,0.0,42.0,225808.8
+P018,Relay Module,B,Non-moving,34,51.0,0.0,51.0,200838.0
+P043,Motor Power Cable,C,Non-moving,36,279.0,0.0,279.0,164866.68
+P012,Bearing Housing,B,Healthy,11,75.0,65.0,21.0,144917.43
+P045,Control Panel Harness,C,Healthy,140,620.0,416.0,344.0,125401.76000000001
+P032,Level Sensor,C,Healthy,24,150.0,149.0,25.0,94033.0
+P038,Vacuum Ejector,A,Healthy,31,209.0,235.99999999999997,4.0,49320.28
+P059,Cable Tie Pack,C,Healthy,1325,6500.0,7214.000000000001,611.0,14523.47

@@ -1,0 +1,76 @@
+part_id,on_hand_qty,allocated_qty,quality_hold_qty,warehouse
+P001,73,13,0,Bonded Stores
+P002,2,0,0,Stores-A
+P003,16,4,2,Bonded Stores
+P004,156,8,0,Stores-A
+P005,86,11,0,Bonded Stores
+P006,18,2,0,Stores-A
+P007,67,29,0,Stores-B
+P008,178,7,0,Stores-B
+P009,11,4,0,Stores-B
+P010,346,80,0,Stores-B
+P011,44,15,4,Bonded Stores
+P012,17,6,0,Stores-B
+P013,129,27,0,Stores-A
+P014,65,9,0,Bonded Stores
+P015,64,5,0,Stores-A
+P016,27,7,0,Bonded Stores
+P017,285,126,0,Stores-A
+P018,35,1,0,Bonded Stores
+P019,91,23,0,Stores-B
+P020,185,17,0,Stores-B
+P021,10,1,0,Stores-A
+P022,69,16,0,Stores-A
+P023,46,10,0,Stores-A
+P024,15,3,0,Stores-A
+P025,51,21,0,Stores-A
+P026,235,104,0,Bonded Stores
+P027,47,7,0,Bonded Stores
+P028,77,15,0,Bonded Stores
+P029,117,8,0,Stores-A
+P030,166,49,0,Stores-A
+P031,122,2,0,Stores-B
+P032,27,3,0,Bonded Stores
+P033,28,11,0,Stores-B
+P034,93,3,0,Stores-A
+P035,26,10,0,Stores-B
+P036,11,3,0,Bonded Stores
+P037,35,9,0,Stores-A
+P038,50,19,0,Stores-B
+P039,50,14,0,Stores-B
+P040,303,101,0,Stores-A
+P041,201,23,0,Bonded Stores
+P042,566,1,0,Stores-B
+P043,64,28,0,Bonded Stores
+P044,148,4,36,Stores-A
+P045,172,32,0,Stores-A
+P046,276,64,64,Stores-A
+P047,9,1,0,Bonded Stores
+P048,125,45,0,Stores-A
+P049,31,0,1,Bonded Stores
+P050,40,3,10,Stores-A
+P051,156,18,0,Bonded Stores
+P052,36,3,0,Bonded Stores
+P053,584,260,124,Stores-A
+P054,2578,223,0,Stores-B
+P055,1145,366,71,Stores-B
+P056,2336,868,0,Stores-A
+P057,264,7,27,Stores-B
+P058,504,107,0,Stores-B
+P059,1386,61,0,Stores-A
+P060,533,86,74,Stores-B
+P061,162,8,0,MRO Stores
+P062,84,4,0,MRO Stores
+P063,700,35,0,MRO Stores
+P064,1360,68,0,MRO Stores
+P065,264,13,0,MRO Stores
+P066,21,1,0,MRO Stores
+P067,16,0,0,MRO Stores
+P068,29,1,0,MRO Stores
+P069,22,1,0,MRO Stores
+P070,99,4,0,MRO Stores
+P071,182,9,0,MRO Stores
+P072,176,8,0,MRO Stores
+P073,338,16,0,MRO Stores
+P074,17,0,0,MRO Stores
+P075,9,0,0,MRO Stores
