@@ -1,21 +1,5 @@
 # Analysis — Inventory Optimization & E&Z Reduction
 
-Synthetic seeded scenario; numbers below are computed from
-`data/processed/` and regenerated on every build.
-
-## Buyer I operating view
-
-The project combines daily buyer execution with inventory optimisation. The
-dashboard starts with a prioritised PO follow-up queue built from supplier
-acknowledgement, ETA, receiving and billing exceptions, then separates that
-work from E&Z disposition. This reflects the operating order: protect
-production, confirm supplier commitments, resolve transaction exceptions,
-then release avoidable inventory.
-
-The queue is analytical triage, not an automated supplier message, PO
-cancellation or payment approval. Buyer, planner and supplier validation is
-required before execution.
-
 ## Findings
 
 1. **Excess is concentrated, not uniform.** Excess above target cover plus
